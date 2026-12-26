@@ -1,15 +1,19 @@
 # Orbis themes
 
-This repository holds the public catalogue and authoring reference for full Orbis interface themes. The catalogue starts empty; there are no theme packages in this repository.
+Open Store, then Themes in Orbis to install a theme.
 
-The version 1 document and catalogue contracts and their validators exist in Orbis. The full theme renderer, package installation and update lifecycle are not available yet. A catalogue entry does not make a theme installable or active.
+## Make your own
 
-Start with the [authoring guide](docs/README.md) and the [copyable authoring prompt](docs/authoring-prompt.md). The machine-readable [theme document schema](schemas/theme-framework-v1.json) and [catalogue schema](schemas/theme-framework-catalogue-v1.json) describe structural constraints; additional semantic validation is required.
+1. In Orbis, open Store, then Themes, and select "Create your own". You get a small theme that works.
+2. Download it from the menu of its card and unpack it.
+3. Change its files. `theme.json` holds the name and the colours, `theme.css` the look, and `templates` what stands where, for example the start menu.
+4. Select "Add a folder" to see it. Orbis names the file and the line of every mistake.
 
-## Quick start
+An AI that is connected to Orbis can read the whole guide by itself and make a theme for you.
 
-1. Read the [component](docs/components.md) and [layout](docs/layouts.md) contracts.
-2. Define JSON settings, tokens and asset references using the [customisation](docs/customisation.md) and [sound](docs/sounds.md) references.
-3. Run the [actual Orbis validators](docs/validation.md) before submitting metadata. Validation does not activate the unfinished runtime.
+## Submit it
 
-The repository is distributed under the [GNU General Public License](LICENSE).
+1. In Orbis, choose Publish, check what will be public and save the ZIP.
+2. Sign in to GitHub in the tab Orbis opens, drop the ZIP into the form and submit the issue.
+3. Read the automatic check in the issue. If it asks for changes, edit the issue and replace the ZIP.
+4. The store owner reviews the pictures and publishes the theme if approved.

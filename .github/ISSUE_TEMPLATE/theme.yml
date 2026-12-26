@@ -1,0 +1,10 @@
+name: Submit a theme
+description: Drop the ZIP saved by Orbis here.
+body:
+  - type: textarea
+    id: theme
+    attributes:
+      label: Theme ZIP
+      description: Drop the ZIP saved by Orbis here.
+    validations:
+      required: true
